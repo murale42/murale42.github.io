@@ -1,19 +1,21 @@
 # 👋 Hi, I'm Aleksandra
-
+[![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AllesKuz)
 ---
 
-### 👩‍💻 About Me
+## 👩‍💻 About Me
 
-I’m a System Analyst with a strong technical background in Software Engineering. 
+I’m a System Analyst with a strong technical background in Software Engineering.  
+🎓 Graduated from Tomsk Polytechnic University (Software Engineering, 2026).
 
-- 🔎 I specialize in **translating business needs into clear technical requirements** (User Stories, Functional Specs).
+- 🔎 I specialize in **translating business needs into clear technical requirements** (User Stories, Functional Specs, SRS).
 - 🧩 I design **system architectures and API interactions** (REST, integration flows) to ensure seamless communication between microservices.
-- 🤝 I act as a **bridge** between stakeholders and development teams, managing backlogs in Jira and ensuring the implementation meets the business goals.
+- 🤝 I act as a **bridge** between stakeholders and development teams, managing backlogs in Jira and ensuring implementation meets business goals.
 - 🛠️ I have hands-on experience with the **full SDLC** (from discovery to deployment) and working knowledge of databases and high-loaded systems.
+- 📊 I’m experienced in **project planning, budgeting, risk management**, and stakeholder communication.
 
 ---
 
-### 🛠 Core Analytical Toolkit
+## 🛠 Core Analytical Toolkit
 
 #### 🧠 Requirements & Modeling
 ![BPMN](https://img.shields.io/badge/-BPMN-005B9F?style=for-the-badge)
@@ -41,11 +43,8 @@ I’m a System Analyst with a strong technical background in Software Engineerin
 ![Draw.io](https://img.shields.io/badge/-Draw.io-F08705?style=for-the-badge)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### 📫 How to reach me
-[![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AllesKuz)
-
 ---
-#### 🖥️ Technical Awareness (Development Background)
+### 🖥️ Technical Awareness (Development Background)
 #### Languages
 ![Python](https://img.shields.io/badge/-Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
